@@ -1,1 +1,1 @@
-Welcome to the mail-addons wiki!
+Welcome to the mail-addons wiki
